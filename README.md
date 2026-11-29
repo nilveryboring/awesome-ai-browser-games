@@ -84,6 +84,7 @@ Maintained by [nilveryboring](https://github.com/nilveryboring), who also runs [
 - [Tabletop Empires](https://www.aigameshare.com/games/tabletop-empires) - Found cities and lead painted miniature armies through eight eras of a turn-based 4X on a 3D tabletop. Built with Claude Opus 5.5 · HTML5.
 - [Tidewell](https://www.aigameshare.com/games/tidewell) - Build and tend a cozy 3D aquarium of procedural fish, breed rare colors and sit back to watch. Built with Claude Opus 4.8 · Three.js.
 - [Vector Tango](https://www.vector-tango.com/) - Guide planes as an air traffic controller in a 3D simulator. Vibe Jam 2025 winner (per [Indie Hackers](https://www.indiehackers.com/post/Uz0wHG4pI3KBOiFhP5YR)); model not stated · Three.js.
+- [WARSHIP WORKSHOP](https://antgames.ai/play/warship-workshop/) - Build a 3D space warship from 289 parts, pick a tactic and watch it fight on its own to climb a shared ladder of 1000 ships. Built with Claude, GPT and Gemini coding agents, per the [itch.io AI disclosure](https://antgames-ai.itch.io/warship-workshop) · Three.js.
 
 ### Sports
 
