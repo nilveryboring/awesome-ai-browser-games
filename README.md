@@ -116,6 +116,7 @@ Maintained by [nilveryboring](https://github.com/nilveryboring), who also runs [
 
 - [AI Browser Game Jam](https://itch.io/jam/ai-browser-game-jam) - itch.io jam (Feb 20 to Mar 17, 2026, theme "Ghost in the Machine") for AI-assisted games where at least half is AI-generated.
 - [AIGameShare](https://www.aigameshare.com/ai-browser-games) - 470+ free AI browser games, each labelled with the model that built it, with leaderboards, cloud saves and weekly trending picks.
+- [GameOLL](https://gameoll.com/play-games/) - 150 free AI-assisted HTML5 browser games, no download or sign-up.
 - [itch.io: AI-generated](https://itch.io/games/tag-ai-generated) - Games on itch.io tagged as AI-generated.
 - [itch.io: LLM](https://itch.io/games/tag-llm) - Games on itch.io tagged llm, including browser-playable ones where a language model runs the game.
 - [itch.io: vibe-coding](https://itch.io/games/tag-vibe-coding) - Games on itch.io tagged vibe-coding.
