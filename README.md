@@ -78,6 +78,7 @@ Maintained by [nilveryboring](https://github.com/nilveryboring), who also runs [
 
 ### Simulation & Strategy
 
+- [Dehemoon](https://dehemoon.org/) - Real-time 2.5D medieval strategy MMO with 5,000+ active players, 70+ land/naval/air units, alliances, and animated battle replays. Built with AI-assisted workflows · Phaser 3.
 - [fly.pieter.com](https://fly.pieter.com/) - Pick a plane and fly in a shared multiplayer flight sim. Built with Cursor · Three.js (credit line on the page: "100% made with AI").
 - [MERIDIAN](https://www.aigameshare.com/games/meridian) - Sail and trade across a spherical Earth with 114 ports while following four treasure expeditions. Built with GPT-6 Astra · HTML5.
 - [Mintfall](https://www.aigameshare.com/games/coin-pusher-roguelite-mintfall) - Push coins in a 3D coin pusher where combos, relics and six rounds shape your coin clip. Built with GPT-6 Astra · WebGL.
