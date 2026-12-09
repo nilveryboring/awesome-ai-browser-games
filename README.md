@@ -100,6 +100,7 @@ Maintained by [nilveryboring](https://github.com/nilveryboring), who also runs [
 - [Infinite Craft](https://neal.fun/infinite-craft/) - Combine two elements to discover a new one, with an AI model deciding what any pair makes.
 - [Lakera Agent Breaker](https://play.lakera.ai/agent-breaker) - Attack ten AI apps (a cycling coach, a legal assistant, a code reviewer) with prompt injections to steal data or secrets, scored 0 to 100 per attempt. Opens at the page that replaced the original Gandalf game.
 - [Perchance AI Text Adventure](https://perchance.org/ai-text-adventure) - Play a free text adventure with no sign-up and no limits, an AI Dungeon alternative.
+- [Simulacra.Ink](https://simulacra.ink/) - Choose a fandom or write a premise, then decide what your character does as an AI narrator continues the story.
 - [Tensor Trust](https://tensortrust.ai/) - Climb a leaderboard by fooling AI language models with prompt injection attacks, and write defenses against others.
 
 ### AI Opponents
