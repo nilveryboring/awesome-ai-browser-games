@@ -104,6 +104,7 @@ Maintained by [nilveryboring](https://github.com/nilveryboring), who also runs [
 
 ### AI Opponents
 
+- [500Toolbox Chess](https://www.500toolbox.com/tools/games/chess) - Play chess against a Stockfish AI opponent at six levels, from beginner to master, or against a friend on one device. Full rules, timers, and PGN and FEN export, free with no signup. AI opponent: Stockfish engine running in the browser.
 - [Chess.com Computer](https://www.chess.com/play/computer) - Play chess against bots at every skill level, from coach bots to a roster of character bots.
 - [Leela Chess Zero](https://lczero.org/play/) - Play against an open-source neural network chess engine.
 - [Lichess](https://lichess.org/) - Play chess against the computer, friends or random opponents with no registration.
