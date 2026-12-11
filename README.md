@@ -39,6 +39,7 @@ Maintained by [nilveryboring](https://github.com/nilveryboring), who also runs [
 - [LAMPLIGHTER](https://www.aigameshare.com/games/lamplighter-pixel-platformer) - Throw a lantern, then blink to it across chasms in a pixel platformer where light turns vines into platforms. Built with Claude Opus 5.5 · HTML5.
 - [LANDFALL](https://www.aigameshare.com/games/landfall) - Parachute into a 48-player first-person battle royale with 47 bot opponents, loot, and a shrinking zone. Built with Claude Fable 5 · Three.js.
 - [Solmere Souls](https://www.aigameshare.com/games/solmere-souls-pixel-arpg) - Fight through four castle-dungeon chapters as Knight, Archer, Mage or Dragonute in a pixel action RPG. Built with Claude Opus 5.5 · HTML5.
+- [Yohon: Bound Souls](https://ugiomin31-ops.itch.io/gangho-hero-mockup) - Hunt spirits in side-scrolling fields, bind their souls as familiars and party up with other players in a wuxia online RPG with 14 sects and 210 familiars. Built with Claude · plain Canvas.
 
 ### Racing
 
