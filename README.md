@@ -81,6 +81,7 @@ Maintained by [nilveryboring](https://github.com/nilveryboring), who also runs [
 - [fly.pieter.com](https://fly.pieter.com/) - Pick a plane and fly in a shared multiplayer flight sim. Built with Cursor · Three.js (credit line on the page: "100% made with AI").
 - [MERIDIAN](https://www.aigameshare.com/games/meridian) - Sail and trade across a spherical Earth with 114 ports while following four treasure expeditions. Built with GPT-6 Astra · HTML5.
 - [Mintfall](https://www.aigameshare.com/games/coin-pusher-roguelite-mintfall) - Push coins in a 3D coin pusher where combos, relics and six rounds shape your coin clip. Built with GPT-6 Astra · WebGL.
+- [Purr Pier](https://purrpier.com/) - Choose a cat job, catch fish across seven waters and trade the catch at a market or cook it at the grill. Built with Claude Opus 5.5 and Claude Fable 5.2 · Phaser.
 - [Tabletop Empires](https://www.aigameshare.com/games/tabletop-empires) - Found cities and lead painted miniature armies through eight eras of a turn-based 4X on a 3D tabletop. Built with Claude Opus 5.5 · HTML5.
 - [Tidewell](https://www.aigameshare.com/games/tidewell) - Build and tend a cozy 3D aquarium of procedural fish, breed rare colors and sit back to watch. Built with Claude Opus 4.8 · Three.js.
 - [Vector Tango](https://www.vector-tango.com/) - Guide planes as an air traffic controller in a 3D simulator. Vibe Jam 2025 winner (per [Indie Hackers](https://www.indiehackers.com/post/Uz0wHG4pI3KBOiFhP5YR)); model not stated · Three.js.
