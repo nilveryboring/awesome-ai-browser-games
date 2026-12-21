@@ -121,6 +121,7 @@ Maintained by [nilveryboring](https://github.com/nilveryboring), who also runs [
 - [itch.io: vibe-coding](https://itch.io/games/tag-vibe-coding) - Games on itch.io tagged vibe-coding.
 - [Vibe Jam](https://vibejam.com/2026/) - Annual jam run by Pieter Levels (levelsio) for browser games with at least 90% AI-written code and no login. 2025 and 2026 entries are archived on the site.
 - [vibecode.game](https://vibecode.game/) - Browse vibe-coded indie games, game jams, developer profiles and AI dev tools.
+- [VibeGame.shop](https://vibegame.shop/) - Handpicked AI-made and indie browser games with creator credits, device-specific controls, and a feed of creator build stories.
 
 ## Tools for Making AI Browser Games
 
