@@ -52,6 +52,7 @@ Maintained by [nilveryboring](https://github.com/nilveryboring), who also runs [
 - [HALDANE-4](https://haldane4.denisbondare.com/) - Survive an ASCII horror game set in the depths of the Southern Ocean. Vibe Jam 2026 "most original" award; model not stated by the author.
 - [Lunar Rover](https://www.aigameshare.com/games/lunar-rover) - Drive a rover across a spherical Moon, charge in sunlight and survive the permanent shadow on battery. Built with GPT-5.5 · Three.js.
 - [NULL AISLE](https://www.aigameshare.com/games/null-aisle) - Explore an infinite data-center maze through failing VHS video and procedural spatial audio. Built with GPT-5 · Three.js.
+- [Wonderlings](https://i18n.koudaiclick.com/) - Catch pixel creatures and unlock all five dragons from one egg while keeping the egg in your collection. Built with OpenAI Codex · HTML5 Canvas.
 
 ### Puzzle & Logic
 
