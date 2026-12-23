@@ -60,6 +60,7 @@ Maintained by [nilveryboring](https://github.com/nilveryboring), who also runs [
 - [Shadow Opera](https://www.aigameshare.com/games/shadow-opera) - Rotate carvings and move a lantern so load-bearing shadows carry you across each act of a shadow-puppet puzzle. Built with Claude Fable 5 · Three.js.
 - [Sokoban](https://www.aigameshare.com/games/sokoban) - Push crates onto goals across 123 levels, each checked by a solver, with undo and optimal-push hints. Built with Claude Fable 5.1 · PixiJS.
 - [WenWare](https://wen-ware.com/) - Guess where and when a historical scene took place in a GeoGuessr-style game. Vibe Jam 2026 bronze; model not stated by the author.
+- [WordJump](https://wordjump.fun/) - Change one letter at a time to climb from a start word to a target word in a free daily word ladder, with unlimited practice and a solver. Built with model not stated · HTML5.
 
 ### Card & Board
 
