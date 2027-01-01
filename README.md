@@ -50,6 +50,7 @@ Maintained by [nilveryboring](https://github.com/nilveryboring), who also runs [
 
 - [Echo Abyss](https://www.aigameshare.com/games/echo-abyss) - Ping sonar to see in the dark, hide in sound shadows from blind hunters and dive as deep as you can with one finger. Built with Claude Fable 5 · HTML5.
 - [HALDANE-4](https://haldane4.denisbondare.com/) - Survive an ASCII horror game set in the depths of the Southern Ocean. Vibe Jam 2026 "most original" award; model not stated by the author.
+- [Keypad Era](https://xianliflc.github.io/java_port_games/index.en.html) - Replay old Java phone games as unofficial multi-platform ports with HD remasters, bug fixes and new content, as downloads or online. More languages are planned. Built with Claude and Grok · Godot.
 - [Lunar Rover](https://www.aigameshare.com/games/lunar-rover) - Drive a rover across a spherical Moon, charge in sunlight and survive the permanent shadow on battery. Built with GPT-5.5 · Three.js.
 - [NULL AISLE](https://www.aigameshare.com/games/null-aisle) - Explore an infinite data-center maze through failing VHS video and procedural spatial audio. Built with GPT-5 · Three.js.
 
